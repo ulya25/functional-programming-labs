@@ -1,0 +1,9 @@
+[
+  {"id": 1, "type": " Deposit ", "amount": 1000.0, "currency": "uah", "status": "Success"},
+  {"id": 2, "type": "withdrawal", "amount": 25.0, "currency": "USD", "status": "success"},
+  {"id": 3, "type": "transfer", "amount": 100.0, "currency": "EUR", "status": "failed"},
+  {"id": 4, "type": "deposit", "amount": 500.0, "currency": "USD", "status": "success"},
+  {"id": 5, "type": "transfer", "amount": 10.0, "currency": "EUR", "status": "pending"},
+  {"id": 6, "type": "withdrawal", "amount": 2000.0, "currency": "UAH", "status": "success"},
+  {"id": 7, "type": "deposit", "amount": 50.0, "currency": "EUR", "status": "success"}
+]

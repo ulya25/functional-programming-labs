@@ -1,0 +1,8 @@
+id,type,amount,currency,status
+1, Deposit ,1000.0,uah,Success
+2,withdrawal,25.0,USD,success
+3,transfer,100.0,EUR,failed
+4,deposit,500.0,USD,success
+5,transfer,10.0,EUR,pending
+6,withdrawal,2000.0,UAH,success
+7,deposit,50.0,EUR,success
